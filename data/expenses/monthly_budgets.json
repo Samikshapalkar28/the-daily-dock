@@ -1,0 +1,13 @@
+{
+    "2025-10": {
+        "income": 100000.0,
+        "investment": 1150.0,
+        "emis": 80000.0,
+        "budget_food": 5000.0,
+        "budget_transport": 4500.0,
+        "budget_shopping": 0.0,
+        "budget_bills": 0.0,
+        "budget_entertainment": 0.0,
+        "budget_other": 0.0
+    }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "task": "exam",
+        "due_date": "2025-10-02",
+        "status": "pending",
+        "priority": "Medium"
+    },
+    {
+        "task": "project",
+        "due_date": "2025-10-02",
+        "status": "pending",
+        "priority": "High"
+    },
+    {
+        "task": "have a food",
+        "due_date": "2025-10-02",
+        "status": "pending",
+        "priority": "Low"
+    },
+    {
+        "task": "water",
+        "due_date": "2025-10-02",
+        "status": "pending",
+        "priority": "Urgent"
+    }
+]
